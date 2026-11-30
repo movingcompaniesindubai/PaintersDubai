@@ -1,0 +1,16 @@
+# Painters Of Dubai
+
+Luxury, animated one-page website for **Painters Of Dubai** targeting the keyword **"best painters dubai"**.
+
+## Files
+- `index.html` – main page (1000+ words, semantic H1/H2/H3, schema, lazy-loaded images)
+- `robots.txt` – crawler rules and sitemap location
+- `sitemap.xml` – sitemap for search engines
+- `README.md` – project notes
+
+## Deploy
+Upload all files to the root folder of the website, then submit `sitemap.xml` in Google Search Console.
+
+## Notes
+- Theme: deep navy and gold, with scroll-reveal, shimmer heading and floating particle animation.
+- Images are inline SVG illustrations (no external files), so they always load instantly. You can replace them with your own project photos later.
